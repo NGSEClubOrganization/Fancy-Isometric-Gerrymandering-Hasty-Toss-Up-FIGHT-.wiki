@@ -1,6 +1,7 @@
 # Assignments for each developer:
 
 ## Henry:
+
 ### Mages:
 - Acrobat
 - Luminomancer
@@ -11,6 +12,7 @@
 - Master
 - Explosives Obsessed
 - Alchemist
+
 ###Warriors:
 - Knight
 - Jedi
@@ -22,6 +24,7 @@
 
 
 ## Jae:
+
 ####Mages:
 - Pyromancer
 - Aquamancer
@@ -32,6 +35,7 @@
 - Shadow
 - Brimstoner
 - Chemist
+
 ###Warriors:
 - Samurai
 - Terminator

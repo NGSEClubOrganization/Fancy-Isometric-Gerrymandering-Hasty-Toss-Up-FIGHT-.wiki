@@ -9,9 +9,9 @@
 - Illusionist
 - Glyphmancer
 - Elemental Artist
-- Master
-- Explosives Obsessed
+- Shadow
 - Alchemist
+- Teleportation Adept
 
 ###Warriors:
 - Knight
@@ -26,13 +26,14 @@
 ## Jae:
 
 ####Mages:
+- Master
+- Explosives Obsessed
 - Pyromancer
 - Aquamancer
-- Teleportation Adept
 - Necromancer
 - Chronomancer
 - Earth Shaper
-- Shadow
+
 - Brimstoner
 - Chemist
 
